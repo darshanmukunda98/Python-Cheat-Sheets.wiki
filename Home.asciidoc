@@ -1,0 +1,2 @@
+Welcome to the Python-Cheat-Sheets wiki!
+Finxter helps you learn computer science and create a valuable code business. 
